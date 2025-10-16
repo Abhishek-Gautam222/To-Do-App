@@ -1,0 +1,42 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    text-align: center;
+    background-color: wheat;
+}
+h1{
+    text-align: center;
+    font-style: bold;
+    color: rgb(77, 128, 0);
+}
+
+
+input{
+    background-color: rgb(219, 219, 219);
+    color: purple;
+}
+
+button{
+    border-radius: 5px;
+    background-color: blueviolet;
+    box-shadow: 4px 6px 12px slategrey;
+}
+button:hover{
+    background-color: indigo;
+    transition:2s 2s ease-in-out 0.5s ;
+}
+
+.delete{
+    border-radius: 5px;
+    background-color: blueviolet;
+    color: white;
+    box-shadow: 4px 6px 12px slategrey;
+}
+
+
+.delete:hover{
+    background-color: skyblue;
+    color: black;
+     transition:4s 7s ease-in-out 0.5s ;
+     box-shadow: 4px 6px 12px slategrey;
+}
